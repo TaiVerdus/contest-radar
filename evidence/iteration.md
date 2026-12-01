@@ -20,9 +20,12 @@
 | V1 | 两条可核对的赛事，验证资格、日期和原文链接这一条路径 | Git 标签 `v1`， [桌面](v1-desktop.png) · [手机](v1-mobile.png) |
 | V2 | 可搜索的目录、分类和状态筛选，校内截止、组委会截止和比赛时间各有一行 | Git 标签 `v2`， [桌面](v2-desktop.png) · [手机](v2-mobile.png) |
 | V3 | 接通采集、保留快照、建立人工复核并发布 GitHub Pages | Git 标签 `v3`，[首次 Actions 运行](https://github.com/TaiVerdus/contest-radar/actions/runs/46596338272)，[桌面](published-desktop.png) · [手机](published-mobile.png) |
+| V3.1 | 按作者要求，借鉴个人主页与 LabPulse 的动效，打磨品牌和赛事卡片 | V3 与本轮使用相同视口对照，[桌面](style-desktop.png) · [手机](style-mobile.png) |
 | V4 | 完成真实试用、选一项证据明确的改动并复看 | 等待真实试用和作者决定 |
 
 同设备的截图使用相同尺寸，桌面 1440 × 1000，手机 390 × 844。Git 标签可用于重新预览历史页面。
+
+V3.1 的需求来自作者指名的「放大左上角 LabPulse 标识」对话。参考 LabPulse `tech-text.js` 的逐字选框与尺寸标签、`particles.js` 的深度视差和缓存光晕，以及主页 `script.js` 的一次性滚动显现。竞赛雷达采用 CSS 动效和一个装饰画布，统一成深墨绿雷达风格；触屏粒子保持静止，系统开启「减少动态效果」时停用扫描和入场。该轮记录的是作者提出的视觉打磨。
 
 ## 3. 功能、想法来源与取舍
 
