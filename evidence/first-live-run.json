@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-01T15:11:53+08:00",
+  "fixedSourcesReached": [
+    "深圳学院通知",
+    "COMAP 参赛规则"
+  ],
+  "failures": {
+    "全国数模组委会": "ConnectionError",
+    "深圳市政府各区动态": "SSLError",
+    "南山区社会创新项目大赛公告": "ConnectionError"
+  },
+  "search": {
+    "baidu": "未配置密钥",
+    "wechat": "未配置密钥"
+  },
+  "checkedArticles": 0,
+  "publicCount": 5,
+  "verifiedArticles": [
+    {
+      "title": "2027 COMAP 数学建模竞赛（MCM/ICM）",
+      "url": "https://www.contest.comap.com/undergraduate/contests/mcm/instructions.html",
+      "dates": {
+        "officialDeadline": "2027-01-29T04:00:00+08:00",
+        "eventStart": "2027-01-29T06:00:00+08:00",
+        "eventEnd": "2027-02-02T09:00:00+08:00"
+      }
+    }
+  ],
+  "review": []
+}

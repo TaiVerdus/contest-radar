@@ -19,7 +19,7 @@
 |---|---|---|
 | V1 | 两条可核对的赛事，验证资格、日期和原文链接这一条路径 | Git 标签 `v1`， [桌面](v1-desktop.png) · [手机](v1-mobile.png) |
 | V2 | 可搜索的目录、分类和状态筛选，校内截止、组委会截止和比赛时间各有一行 | Git 标签 `v2`， [桌面](v2-desktop.png) · [手机](v2-mobile.png) |
-| V3 | 接通采集、保留快照、建立人工复核和 GitHub Pages 工作流 | Git 标签 `v3`，查看仓库 Actions |
+| V3 | 接通采集、保留快照、建立人工复核并发布 GitHub Pages | Git 标签 `v3`，[首次 Actions 运行](https://github.com/TaiVerdus/contest-radar/actions/runs/46596338272)，[桌面](published-desktop.png) · [手机](published-mobile.png) |
 | V4 | 完成真实试用、选一项证据明确的改动并复看 | 等待真实试用和作者决定 |
 
 同设备的截图使用相同尺寸，桌面 1440 × 1000，手机 390 × 844。Git 标签可用于重新预览历史页面。
@@ -30,7 +30,7 @@
 |---|---|---|
 | [competition-calendar](https://github.com/tobyberry666/competition-calendar)，MIT | 多源采集、按截止排序、保留待确认信息 | 只采已配置机构的公开原文作为自动发布依据，留出校内和组委会两个日期字段 |
 | [competitions-platform](https://github.com/lucia212/competitions-platform)，MIT | 类别搜索和多个时间节点 | 把时间放到卡片同一个位置，日期文本本身就是核验链接 |
-| [contest-tracker](https://github.com/cyberspace-cs/contest-tracker)，MIT | 定时任务生成静态数据，通过 Pages 发布 | 复用架构思路，采集器和页面独立编写 |
+| [contest-tracker](https://github.com/cyberspace-cs/contest-tracker)，MIT | 定时任务生成静态数据，通过 Pages 发布 | 对照[参考站截图](reference-contest-tracker.png)观察状态筛选和截止排序，独立实现以资格与日期证据为重点的页面 |
 
 ## 4. 实现问题与验证
 
@@ -43,6 +43,8 @@
 | 学校不同，校内通知不通用 | 站点缺少本校日期时保持空白，日期链接回发布证据。在桌面、手机检查 COMAP 卡片和报名入口 |
 
 回归命令见 README。浏览器检查覆盖横向溢出、搜索、类别筛选、状态筛选、往届隐藏、截止排序、原文和报名链接。测试样例中的虚拟赛事只用于校验采集器。
+
+首次线上运行于 2026-12-01 15:11（北京时间）采集并发布 5 条可追溯的赛事。GitHub 运行中学院通知和 COMAP 原文可访问，其他固定来源遇到网络或 TLS 错误。搜索 API 仍待配置密钥，因此页面显示「部分来源未更新」。[首次运行的采集报告](first-live-run.json)保留了实际发生的情况，包括 COMAP 的日期证据。已用桌面和手机视口针对公开网址复验搜索、排序和入口。
 
 ## 5. AI 协作、反馈与反思
 
