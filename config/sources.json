@@ -1,0 +1,21 @@
+{
+  "feeds": [
+    {"name": "深圳学院通知", "url": "https://sz.tju.edu.cn/xwdt/tzgg.htm", "listing": true},
+    {"name": "全国数模组委会", "url": "https://www.mcm.edu.cn/" , "listing": true},
+    {"name": "深圳市政府各区动态", "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/", "listing": true},
+    {"name": "南山区社会创新项目大赛公告", "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_12946139.html"},
+    {"name": "COMAP 参赛规则", "url": "https://www.contest.comap.com/undergraduate/contests/mcm/instructions.html"}
+  ],
+  "publishers": {
+    "sz.tju.edu.cn": {"name": "天津大学深圳学院", "scope": "本校相关"},
+    "www.mcm.edu.cn": {"name": "全国数模组委会", "scope": "全国开放"},
+    "www.sz.gov.cn": {"name": "深圳市政府门户", "scope": "深圳本地"},
+    "stic.sz.gov.cn": {"name": "深圳市科技创新局", "scope": "深圳本地"},
+    "www.contest.comap.com": {"name": "COMAP", "scope": "国际开放"},
+    "contest.comap.com": {"name": "COMAP", "scope": "国际开放"},
+    "www.3chuang.net": {"name": "三创赛竞组委", "scope": "全国开放"},
+    "dasai.lanqiao.cn": {"name": "蓝桥杯组委会", "scope": "全国开放"}
+  },
+  "wechatAccounts": [],
+  "searchQueries": ["天津大学深圳学院 大学生 竞赛 报名 通知", "大学生 竞赛 深圳 全国 报名 数学建模 计算机 创新创业"]
+}

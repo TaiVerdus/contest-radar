@@ -3,6 +3,21 @@
   "mode": "seed",
   "contests": [
     {
+      "id": "lanqiao-software-18",
+      "title": "第十八届蓝桥杯 · 软件赛",
+      "category": "计算机与 AI",
+      "scope": "全国开放",
+      "summary": "面向在校生的个人编程赛事，包含 C/C++、Java 和 Python 等项目。",
+      "eligibility": "在校学生按软件赛项目及学籍组别报名，具体分组见组委会指南。",
+      "team": "个人参赛。",
+      "keywords": ["蓝桥杯", "程序设计", "编程", "算法"],
+      "registrationUrl": "https://dasai.lanqiao.cn/",
+      "registrationLabel": "蓝桥杯报名官网",
+      "registrationStart": { "value": "2026-10-08T10:00:00+08:00", "url": "https://cxcy.dlou.edu.cn/2026/1116/c5769a210483/page.htm" },
+      "officialDeadline": { "value": "2026-12-18T14:00:00+08:00", "url": "https://jwc.cugb.edu.cn/c/2026-11-03/860350.shtml" },
+      "source": { "name": "蓝桥杯组委会总通知", "url": "https://dasai.lanqiao.cn/notices/3004" }
+    },
+    {
       "id": "comap-mcm-icm-2027",
       "title": "2027 COMAP 数学建模竞赛（MCM/ICM）",
       "category": "数学建模",
@@ -43,8 +58,8 @@
       "eligibility": "高校在读学生及毕业不满两年的青年。",
       "team": "可个人参赛，或最多 5 人组队。",
       "keywords": ["深圳", "南山", "公益", "益创星"],
-      "officialDeadline": { "value": "2026-09-21", "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_12946139.html" },
-      "source": { "name": "深圳市政府门户 · 南山区公告", "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_12946139.html" }
+      "officialDeadline": { "value": "2026-09-21", "url": "https://www.szns.gov.cn/nsqmzj/gkmlpt/content/12/12942/post_12942116.html" },
+      "source": { "name": "深圳市南山区民政局", "url": "https://www.szns.gov.cn/nsqmzj/gkmlpt/content/12/12942/post_12942116.html" }
     },
     {
       "id": "cumcm-2026",
