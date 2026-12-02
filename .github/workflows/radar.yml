@@ -5,7 +5,8 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: '15 23 * * *' # 07:15 the following day in Beijing
+    - cron: '15 7 * * *'
+      timezone: Asia/Shanghai
 
 concurrency:
   group: contest-radar-pages

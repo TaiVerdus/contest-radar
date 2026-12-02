@@ -7,7 +7,7 @@
       const glyph = document.createElement('span');
       glyph.className = 'scan-glyph';
       glyph.textContent = letter;
-      glyph.style.setProperty('--scan-delay', `${.25 + index * .24}s`);
+      glyph.style.setProperty('--scan-delay', `${.25 + index * .56}s`);
       glyph.addEventListener('pointerenter', event => {
         if (event.pointerType === 'mouse' && !reducedMotion.matches) glyph.dataset.active = '';
       });
@@ -35,9 +35,9 @@
     sprite.width = sprite.height = 24;
     const paint = sprite.getContext('2d');
     const halo = paint.createRadialGradient(12, 12, 0, 12, 12, 12);
-    halo.addColorStop(0, '#e0ffd5');
-    halo.addColorStop(.24, '#b1f6cbad');
-    halo.addColorStop(1, '#88dea600');
+    halo.addColorStop(0, '#639c7c');
+    halo.addColorStop(.24, '#71aa897a');
+    halo.addColorStop(1, '#85bb9b00');
     paint.fillStyle = halo;
     paint.fillRect(0, 0, 24, 24);
 
